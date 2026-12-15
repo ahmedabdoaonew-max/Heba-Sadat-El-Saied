@@ -1,0 +1,35 @@
+/* زر القرآن المضيء + قارئ المصحف */
+.qbtn{position:relative;display:inline-block;max-width:100%;margin-top:18px;padding:3px;border:0;border-radius:18px;overflow:hidden;cursor:pointer;background:#6b4a14;font:inherit;animation:qglow 2.4s ease-in-out infinite}
+.qbtn::before{content:"";position:absolute;left:50%;top:50%;width:260%;aspect-ratio:1;background:conic-gradient(from 0deg,transparent 0 55%,#fff3b0 74%,#fff 80%,#e8c46e 86%,transparent 96%);animation:qspin 2.6s linear infinite}
+.qbtn>span{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;padding:15px 30px;border-radius:15px;overflow:hidden;background:linear-gradient(135deg,#f6dc8e,#cfa95e 45%,#a97c2c);color:#2a1236;font:700 clamp(18px,4.6vw,22px) Amiri,serif}
+.qbtn>span::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);animation:qshine 3s ease-in-out infinite}
+.qbtn svg{width:26px;height:26px;fill:#2a1236;flex:none}
+.qbtn:hover{transform:translateY(-2px)}
+@keyframes qspin{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes qshine{0%{left:-60%}60%,100%{left:130%}}
+@keyframes qglow{0%,100%{box-shadow:0 0 14px rgba(207,169,94,.5),0 0 34px rgba(207,169,94,.25)}50%{box-shadow:0 0 26px rgba(246,220,142,.9),0 0 64px rgba(207,169,94,.5)}}
+@media(prefers-reduced-motion:reduce){.qbtn,.qbtn::before,.qbtn>span::after{animation:none}}
+.qm{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;background:var(--night);padding-top:env(safe-area-inset-top,0px)}
+.qm[hidden]{display:none}
+.qh{display:flex;align-items:center;justify-content:space-between;padding:10px 18px;background:var(--plum);border-bottom:1px solid var(--line)}
+.qh h2{font-size:24px}
+.qx{width:40px;height:40px;border-radius:50%;border:1px solid var(--gold);background:none;color:var(--gold);font-size:22px;cursor:pointer}
+.qc{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px 18px 4px;font-size:14px;color:var(--mute)}
+.qc label{display:flex;flex-direction:column;gap:4px}
+.qc select{font:inherit;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:#1f0f29;color:var(--ivory)}
+.qc .ck{grid-column:1/-1;flex-direction:row;align-items:center;gap:8px}
+.qst{text-align:center;color:var(--gold);font-size:14px;min-height:22px;padding:0 18px}
+.qbody{flex:1;overflow:auto;padding:8px 18px 24px}
+.mushaf{max-width:820px;margin:0 auto;font:400 clamp(24px,4.4vw,32px)/2.5 'Amiri Quran',Amiri,serif;text-align:justify}
+.surah-head{text-align:center;color:var(--gold);font:700 34px/1.6 Amiri,serif;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;background:rgba(207,169,94,.07)}
+.bismillah{text-align:center;margin-bottom:6px}
+.ayah{cursor:pointer;border-radius:8px;transition:background .3s}
+.ayah.playing{background:rgba(207,169,94,.24)}
+.ayah .num{color:var(--gold);font-size:.7em}
+.qbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));background:var(--plum);border-top:1px solid var(--line)}
+.qbar .inf{min-width:0}
+.qbar b{display:block;font:700 18px Amiri,serif;color:var(--gold)}
+.qbar small{display:block;color:var(--mute);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qbar .ct{direction:ltr;display:flex;gap:8px;flex:none}
+.qbar button{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:none;color:var(--gold);font-size:18px;cursor:pointer}
+.qbar #qPlay{background:var(--gold);color:#2a1236;width:52px;height:52px}
