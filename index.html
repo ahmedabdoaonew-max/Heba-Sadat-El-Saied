@@ -5,7 +5,7 @@
 <title>هبة سادات السعيد شوشه — السيرة الذاتية</title>
 <meta name="claude:search" content="سيرة ذاتية رقمية لهبة سادات السعيد شوشه: مُجازة في القرآن الكريم برواية شعبة وحفص عن عاصم، خريجة تجارة إدارة أعمال جامعة بورسعيد. صفحة بها شهادات متحركة ومعرض صور وروابط تواصل. بهوية بنفسجية وذهبية.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap">
 <style>
 :root{--night:#150a1b;--plum:#2a1236;--orchid:#8a3f9e;--gold:#cfa95e;--ivory:#f7f0e3;--mute:#cbbbd3;--line:rgba(207,169,94,.28);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *,*::before,*::after{box-sizing:inherit}
@@ -33,6 +33,7 @@ nav li a:hover{color:var(--gold)}
 .hero-txt{padding:60px 0 70px;position:relative;z-index:2}
 .hero-txt p.t{color:var(--gold);margin:0 0 6px;font-size:18px}
 .hero h1{font-size:clamp(40px,7vw,76px)}
+.en{font:400 clamp(20px,3vw,28px) Amiri,serif;letter-spacing:.08em;color:var(--gold);margin:8px 0 0;text-align:right}
 .hero .lead{color:var(--mute);max-width:46ch;margin:16px 0 26px}
 .photo{position:relative;align-self:stretch;min-height:420px}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;
@@ -117,6 +118,7 @@ footer{padding:26px 20px calc(26px + env(safe-area-inset-bottom,0px));text-align
 @media(prefers-reduced-motion:reduce){.track{animation:none}.fab::before{animation:none}html{scroll-behavior:auto}}
 @media print{nav,.fab,.marq,.dots,.bar{display:none}body{background:#fff;color:#000}h2{color:#2a1236}}
 </style>
+<link rel="stylesheet" href="css/quran.css">
 </head>
 <body>
 <nav><div class="wrap">
@@ -128,12 +130,15 @@ footer{padding:26px 20px calc(26px + env(safe-area-inset-bottom,0px));text-align
 <div class="hero-txt">
 <p class="t">مُجازة في القرآن الكريم</p>
 <h1>هبة سادات<br>السعيد شوشه</h1>
+<p class="en" dir="ltr" lang="en">Heba Sadat El Saied</p>
 <p class="lead">بقراءة الإمام عاصم برواية شعبة وحفص من طريق الشاطبية، وخريجة تجارة إدارة أعمال، تجمع بين طلب العلم وتعليمه.</p>
 <div class="btns">
 <a class="btn main" data-wa href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.300 1.200-1.800 1.200-.5.1-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.400 0 .5l-.3.500-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.100.100.100.700-.1 1.300z"/></svg>واتساب</a>
 <a class="btn" href="https://www.facebook.com/share/1Hvf2rgHL5/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.500 22v-8h2.700l.4-3.200h-3.100V8.800c0-.9.300-1.500 1.600-1.500h1.700V4.400c-.3 0-1.300-.1-2.400-.1-2.400 0-4.100 1.500-4.100 4.200v2.300H7.600V14h2.700v8z"/></svg>فيسبوك</a>
 <a class="btn" href="https://vm.tiktok.com/ZS9aFu4WgedqN-t2seO/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.600 2h-3.200v13.400a2.800 2.800 0 1 1-2.800-2.800c.3 0 .6 0 .8.100V9.400a6 6 0 1 0 5.200 5.900V8.600a7.400 7.400 0 0 0 4.300 1.400V6.800A4.300 4.300 0 0 1 16.600 2z"/></svg>تيك توك</a>
-</div></div>
+</div>
+<button class="qbtn" id="openQuran" type="button" aria-haspopup="dialog"><span><svg viewBox="0 0 24 24"><path d="M12 5.5C10.3 4.3 8 4 5 4v14c3 0 5.300.3 7 1.500 1.700-1.200 4-1.500 7-1.500V4c-3 0-5.300.3-7 1.500zm-.8 11.400c-1.600-.7-3.300-.9-5.200-1V6c1.800.1 3.500.4 5.200 1.200z"/></svg>قراءة أو تشغيل القرآن كاملًا</span></button>
+</div>
 <div class="photo"><img data-img="portrait" alt="هبة سادات السعيد"></div>
 </div></header>
 
@@ -193,7 +198,7 @@ footer{padding:26px 20px calc(26px + env(safe-area-inset-bottom,0px));text-align
 <a class="btn" href="https://vm.tiktok.com/ZS9aFu4WgedqN-t2seO/" target="_blank" rel="noopener">حسابي على تيك توك</a>
 <a class="btn" href="tel:01204608522">اتصال ٠١٢٠٤٦٠٨٥٢٢</a>
 </div></div></section>
-<footer>هبة سادات السعيد شوشه</footer>
+<footer>هبة سادات السعيد شوشه · <span dir="ltr" lang="en">Heba Sadat El Saied</span></footer>
 
 <div class="fabs">
 <a class="fab fb" href="https://www.facebook.com/share/1Hvf2rgHL5/" target="_blank" rel="noopener" aria-label="فيسبوك"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6V14h2.7v8z"/></svg></a>
@@ -202,6 +207,15 @@ footer{padding:26px 20px calc(26px + env(safe-area-inset-bottom,0px));text-align
 <a class="fab wa" data-wa href="#" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm5.200 14.200c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.400 0 .5l-.3.500-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.100.100.100.700-.1 1.300z"/></svg></a>
 </div>
 <div class="lb" id="lb"><img alt=""></div>
+<div class="qm" id="qModal" role="dialog" aria-modal="true" aria-label="القرآن الكريم" hidden>
+<div class="qh"><h2>القرآن الكريم</h2><button class="qx" id="qClose" type="button" aria-label="إغلاق">✕</button></div>
+<div class="qc"><label>القارئ<select id="reciterSel"></select></label><label>السورة<select id="surahSel"></select></label>
+<label class="ck"><input type="checkbox" id="autoNext" checked> الانتقال تلقائيًا للسورة التالية</label></div>
+<div class="qst" id="qStatus"></div>
+<div class="qbody"><article id="mushaf" class="mushaf" aria-live="polite"></article></div>
+<div class="qbar"><div class="inf"><b id="qTitle">الفاتحة</b><small id="qSub"></small></div>
+<div class="ct"><button id="qPrev" type="button" aria-label="السابق">⏮</button><button id="qPlay" type="button" aria-label="تشغيل أو إيقاف">▶</button><button id="qNext" type="button" aria-label="التالي">⏭</button></div></div>
+</div>
 
 <script>
 const WA_USER="norelden956";
@@ -240,5 +254,6 @@ const tr=document.getElementById("track");
 [...WORK,...WORK].forEach(([k,c])=>{const d=document.createElement("div");d.className="card";
  d.innerHTML='<img alt="'+c+'"><p>'+c+'</p>';d.firstChild.src=IMG[k];d.onclick=()=>zoom(IMG[k]);tr.appendChild(d)});
 </script>
+<script src="js/quran.js" defer></script>
 </body>
 </html>
